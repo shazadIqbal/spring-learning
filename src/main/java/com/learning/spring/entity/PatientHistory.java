@@ -19,7 +19,9 @@ public class PatientHistory {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column
     private String diagnosis;
+    @Column
     private String treatment;
 
     @JsonFormat(pattern = "dd/MM/yyyy")

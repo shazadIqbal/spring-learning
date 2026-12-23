@@ -3,6 +3,7 @@ package com.learning.spring.controller;
 import com.learning.spring.entity.Patient;
 import com.learning.spring.entity.PatientHistory;
 import com.learning.spring.service.PatientService;
+import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,7 +21,7 @@ public class PatientController {
     }
 
     @PostMapping
-    public ResponseEntity<Patient> createPatient(@RequestBody Patient patient){
+    public ResponseEntity<Patient> createPatient(@Valid @RequestBody Patient patient){
         return ResponseEntity.ok(patientService.createPatient(patient));
     }
 

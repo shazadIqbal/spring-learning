@@ -13,7 +13,6 @@ import java.util.List;
 @RequestMapping("/api/person")
 public class PersonController {
 
-
     private final PersonService personService;
 
     public PersonController(PersonService personService) {
